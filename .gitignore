@@ -1,0 +1,27 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local files
+*.local
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE settings
+.vscode/*
+!.vscode/extensions.json
+.idea/
